@@ -1,0 +1,29 @@
+{
+  "name": "weekly-wechat-public-articles-update-marketing-1",
+  "version": "1.0.0",
+  "description": "基于 docmd 构建的纯静态 HTML 站点，用于展示由 WorkBuddy 生成的 AI 热点分析报告。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "build": "docmd build",
+    "dev": "docmd dev",
+    "preview": "docmd preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jacklearntech/weekly-wechat-public-articles-update-marketing-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jacklearntech/weekly-wechat-public-articles-update-marketing-1/issues"
+  },
+  "homepage": "https://github.com/jacklearntech/weekly-wechat-public-articles-update-marketing-1#readme",
+  "dependencies": {
+    "@docmd/core": "^0.8.16"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "营销行业热点周报",
+  "url": "https://weekly-report-hub.vercel.app",
+  "base": "/",
+  "src": "docs",
+  "out": "site",
+  "engine": "js",
+  "layout": {
+    "spa": true,
+    "header": {
+      "enabled": true
+    },
+    "sidebar": {
+      "collapsible": true,
+      "defaultCollapsed": false
+    },
+    "optionsMenu": {
+      "position": "sidebar-top",
+      "components": {
+        "search": true,
+        "themeSwitch": true
+      }
+    },
+    "footer": {
+      "style": "minimal",
+      "content": "© 2026 公号三刀 · AI 热点分析报告",
+      "branding": true
+    }
+  },
+  "theme": {
+    "name": "default",
+    "appearance": "system",
+    "codeHighlight": true
+  },
+  "minify": true,
+  "autoTitleFromH1": true,
+  "copyCode": true,
+  "pageNavigation": true,
+  "navigation": [
+    { "title": "首页", "path": "/", "icon": "home" },
+    {
+      "title": "周报",
+      "icon": "calendar",
+      "collapsible": true,
+      "children": [
+        { "title": "2026-W30 (07/14-07/20)", "path": "/reports/weekly/2026-W30/" },
+        { "title": "2026-W29 (07/09-07/15)", "path": "/reports/weekly/2026-W29/" }
+      ]
+    }
+  ],
+  "plugins": {
+    "seo": {
+      "defaultDescription": "营销行业热点话题周报 - 基于 RSS 聚合源的 AI 分析报告"
+    }
+  }
+}
