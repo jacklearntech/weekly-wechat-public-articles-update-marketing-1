@@ -7,8 +7,8 @@
 
 - **项目名称**: 公众号热点报告静态站 (Weekly Report Hub)
 - **性质**: 基于 `docmd` 构建的纯静态 HTML 站点
-- **用途**: 展示由 WorkBuddy 生成的 AI 热点分析报告
-- **部署方式**: GitHub Actions CI/CD → GitHub Pages
+- **用途**: 展示 AI 生成的营销行业热点分析报告
+- **部署方式**: Vercel 自动部署
 
 ## 2. 技术栈
 
@@ -17,8 +17,8 @@
 | 内容源 | Markdown | 所有报告以 `.md` 格式存储于 `docs/` |
 | 构建工具 | docmd | 将 Markdown 转换为静态 HTML |
 | 包管理 | npm | 依赖管理与脚本运行 |
-| CI/CD | GitHub Actions | 自动构建并部署至 GitHub Pages |
-| 托管 | GitHub Pages | 纯静态站点托管 |
+| CI/CD | Vercel | Push 自动构建并部署 |
+| 托管 | Vercel | 静态站点托管 |
 
 ## 3. 目录结构
 
@@ -57,5 +57,5 @@ CLAUDE.md                   # Claude Code 指令集
 ## 5. 数据流
 
 ```
-WorkBuddy (AI生成) → 人工审核 → docs/reports/*.md → docmd build → site/ → GitHub Pages
+AI 分析 → 人工审核 → docs/reports/*.md → docmd build → site/ → Vercel
 ```

@@ -1,7 +1,7 @@
 {
   "name": "weekly-wechat-public-articles-update-marketing-1",
   "version": "1.0.0",
-  "description": "基于 docmd 构建的纯静态 HTML 站点，用于展示由 WorkBuddy 生成的 AI 热点分析报告。",
+  "description": "基于 docmd 构建的纯静态站点，展示 AI 生成的营销行业热点分析报告。",
   "main": "index.js",
   "directories": {
     "doc": "docs"
