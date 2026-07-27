@@ -43,6 +43,7 @@
       "icon": "calendar",
       "collapsible": true,
       "children": [
+        { "title": "2026-W31 (07/20-07/27)", "path": "/reports/weekly/2026-W31/" },
         { "title": "2026-W30 (07/14-07/20)", "path": "/reports/weekly/2026-W30/" },
         { "title": "2026-W29 (07/09-07/15)", "path": "/reports/weekly/2026-W29/" }
       ]
